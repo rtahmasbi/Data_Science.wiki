@@ -1,4 +1,4 @@
 # Generalized Linear Models
-[Ordinary Least Squares](Ordinary_Least_Squares)
+[Ordinary Least Squares](Ordinary-Least-Squares)
 
-[Ridge Regression](Ridge_Regression)
+[Ridge Regression](Ridge-Regression)

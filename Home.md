@@ -1,10 +1,10 @@
 Welcome to the Data Science wiki!
 
-# [Supervised learning](Supervised_Learning)
+# [Supervised learning](Supervised Learning)
 
-# [Unsupervised learning](Unsupervised_Learning)
+# [Unsupervised learning](Unsupervised Learning)
 
-# [Loss functions](Loss_Functions)
+# [Loss functions](Loss Functions)
 
-# [Optimization algorithms](Optimization_Algorithms)
+# [Optimization algorithms](Optimization Algorithms)
 

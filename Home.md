@@ -1,12 +1,10 @@
-Welcome to the Data_Science wiki!
+Welcome to the Data Science wiki!
 
-# Supervised learning
-## Generalized Linear Models
-[Ordinary Least Squares](Ordinary_Least_Squares)
+# [Supervised learning](Supervised_Learning)
 
-# Unsupervised learning
+# [Unsupervised learning](Unsupervised_Learning)
 
-# Loss functions
+# [Loss functions](Loss_Functions)
 
-# Optimization algorithms
+# [Optimization algorithms](Optimization_Algorithms)
 

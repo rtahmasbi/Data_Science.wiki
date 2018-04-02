@@ -1,6 +1,6 @@
 Welcome to the Data Science wiki!
 
-# [Supervised learning](Supervised-Learning)
+# [Supervised learning](Supervised-Learning/)
 
 # [Unsupervised learning](Unsupervised-Learning)
 

@@ -1,2 +1,2 @@
-# Gaussian_mixture_models
+# Gaussian mixture models
 [Gaussian Mixture](Gaussian_Mixture)
